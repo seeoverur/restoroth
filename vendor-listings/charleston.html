@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Charleston Restaurant Vendors & Suppliers Directory | Resto Roth</title>
+
+<meta name="description" content="Charleston, SC restaurant vendors chosen by operators: food distributors, local produce, seafood, coffee, beverage distributors, kitchen equipment, hood cleaning and commercial cleaning.">
+
+<link rel="canonical" href="https://restoroth.com/vendor-listings/charleston.html">
+
+<style>
+:root {
+  --dark:#152b24;
+  --green:#345d49;
+  --lime:#dbed9c;
+  --cream:#f8f8f3;
+  --soft:#edf2e8;
+  --muted:#59695f;
+  --border:#dce4d8;
+}
+
+* {box-sizing:border-box}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:85px;
+}
+
+body {
+  margin:0;
+  background:var(--cream);
+  color:var(--dark);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.7;
+}
+
+a {text-decoration:none;color:inherit}
+
+h1,h2,h3 {
+  line-height:1.17;
+  font-weight:800;
+  margin:0 0 20px;
+}
+
+h1 {font-size:clamp(2.4rem,4.6vw,4.2rem)}
+h2 {font-size:clamp(2rem,3vw,3rem)}
+h3 {font-size:20px}
+
+p {
+  color:var(--muted);
+  margin:0 0 18px;
+}
+
+p a {
+  color:var(--green);
+  font-weight:700;
+  border-bottom:1px solid var(--border);
+}
+
+p a:hover {border-color:var(--green)}
+
+.container {
+  width:100%;
+  max-width:1140px;
+  margin:auto;
+  padding:0 20px;
+}
+
+.row {
+  display:flex;
+  flex-wrap:wrap;
+  margin:0 -12px;
+  row-gap:24px;
+}
+
+.row>* {
+  padding:0 12px;
+  width:100%;
+}
+
+@media(min-width:768px) {
+  .col-md-4 {width:33.333%}
+  .col-md-6 {width:50%}
+}
+
+@media(min-width:992px) {
+  .col-lg-4 {width:33.333%}
+  .col-lg-5 {width:41.666%}
+  .col-lg-7 {width:58.333%}
+}
+
+section {padding:80px 0}
+
+.kicker {
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:var(--green);
+  margin-bottom:13px;
+}
+
+.text-green {color:var(--green)}
+.bg-white {background:white}
+.bg-soft {background:var(--soft)}
+
+.btn {
+  display:inline-block;
+  border:2px solid transparent;
+  border-radius:8px;
+  padding:12px 22px;
+  font-size:15px;
+  font-weight:700;
+  line-height:1.5;
+  text-align:center;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.btn-proof,
+.btn-proof:visited {
+  background:var(--dark);
+  border-color:var(--dark);
+  color:#fff!important;
+}
+
+.btn-proof:hover,
+.btn-proof:focus {
+  background:var(--green);
+  border-color:var(--green);
+}
+
+.btn-outline,
+.btn-outline:visited {
+  background:transparent;
+  border-color:var(--dark);
+  color:var(--dark)!important;
+}
+
+.btn-outline:hover,
+.btn-outline:focus {
+  background:var(--dark);
+  color:#fff!important;
+}
+
+/* NAVIGATION */
+.navbar {
+  background:var(--cream);
+  border-bottom:1px solid var(--border);
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.nav-inner {
+  min-height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.navbar-brand {
+  display:inline-flex;
+  align-items:center;
+  flex-shrink:0;
+}
+
+.logo-img {
+  display:block;
+  width:auto;
+  height:50px;
+  max-width:220px;
+  object-fit:contain;
+}
+
+.footer-logo {height:55px}
+
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:24px;
+}
+
+.nav-links a:not(.btn) {
+  font-size:14px;
+  font-weight:700;
+}
+
+.nav-links a:not(.btn):hover,
+.nav-links a.active {color:var(--green)}
+
+.nav-links .btn {
+  padding:9px 18px;
+  font-size:14px;
+}
+
+.nav-toggle {
+  display:none;
+  background:none;
+  border:1px solid var(--green);
+  border-radius:7px;
+  font-size:25px;
+  padding:3px 12px;
+  color:var(--dark);
+  cursor:pointer;
+}
+
+/* HERO */
+.hero {
+  position:relative;
+  padding:110px 0 95px;
+  color:white;
+  background:linear-gradient(135deg,#152b24 0%,#2b4939 55%,#416a52 100%);
+  overflow:hidden;
+}
+
+/* Drop a photo at /img/charleston.jpg and it shows behind the hero */
+.hero-photo {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:.32;
+}
+
+.hero .container {position:relative}
+
+.hero .kicker {color:var(--lime)}
+.hero h1 {color:white;max-width:850px}
+.hero h1 span {color:var(--lime)}
+
+.hero .lead {
+  font-size:19px;
+  max-width:680px;
+  color:#d7e5d9;
+}
+
+.hero-actions {
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:28px;
+}
+
+.hero .btn-outline {
+  border-color:white;
+  color:white!important;
+}
+
+.hero .btn-outline:hover {
+  background:white;
+  color:var(--dark)!important;
+}
+
+.hero .btn-proof {
+  background:var(--lime);
+  border-color:var(--lime);
+  color:var(--dark)!important;
+}
+
+.hero .btn-proof:hover {
+  background:white;
+  border-color:white;
+}
+
+.stats {
+  display:flex;
+  gap:34px;
+  flex-wrap:wrap;
+  margin-top:40px;
+  padding-top:26px;
+  border-top:1px solid rgba(255,255,255,.18);
+}
+
+.stat strong {
+  display:block;
+  font-size:30px;
+  line-height:1.1;
+  color:white;
+}
+
+.stat span {
+  font-size:13px;
+  color:#bcd0c1;
+}
+
+/* BREADCRUMB */
+.crumbs {
+  font-size:13px;
+  padding:14px 0;
+  background:white;
+  border-bottom:1px solid var(--border);
+  color:var(--muted);
+}
+
+.crumbs a {font-weight:700;color:var(--green)}
+
+/* FILTERS */
+.filters {
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:34px;
+}
+
+.filter {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:30px;
+  padding:8px 17px;
+  font-size:14px;
+  font-weight:700;
+  color:var(--dark);
+  cursor:pointer;
+  font-family:inherit;
+}
+
+.filter:hover {border-color:var(--green)}
+
+.filter.active {
+  background:var(--dark);
+  border-color:var(--dark);
+  color:white;
+}
+
+.section-heading {
+  max-width:780px;
+  margin-bottom:34px;
+}
+
+/* LISTING CARDS */
+.listing {
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  background:white;
+  border:1px solid var(--border);
+  border-radius:15px;
+  overflow:hidden;
+  transition:.2s;
+}
+
+.listing:hover {
+  transform:translateY(-3px);
+  box-shadow:0 14px 30px rgba(21,43,36,.09);
+}
+
+/* Photo slot: drop /img/listings/<slug>.jpg to replace the tile */
+.listing-photo {
+  position:relative;
+  height:190px;
+  display:flex;
+  align-items:flex-end;
+  padding:18px;
+  color:white;
+  background:linear-gradient(135deg,#2b4939,#5b8a6c);
+}
+
+.listing-photo.sale {background:linear-gradient(135deg,#152b24,#345d49 70%,#7d9b54)}
+.listing-photo.soon {background:linear-gradient(135deg,#3a3f2c,#6b7a3d)}
+
+.listing-photo img {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.listing-photo .street {
+  position:relative;
+  font-size:24px;
+  font-weight:800;
+  line-height:1.15;
+  text-shadow:0 2px 10px rgba(0,0,0,.25);
+}
+
+.badge {
+  position:absolute;
+  top:14px;
+  left:14px;
+  z-index:2;
+  background:var(--lime);
+  color:var(--dark);
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  border-radius:30px;
+  padding:4px 11px;
+}
+
+.badge.sale {background:white}
+.badge.soon {background:#f4d98b}
+
+.listing-body {
+  padding:24px 24px 22px;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+
+.area {
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  color:var(--green);
+  margin-bottom:6px;
+}
+
+.listing h3 {margin-bottom:12px}
+
+.facts {
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  margin-bottom:14px;
+}
+
+.fact {
+  background:var(--soft);
+  border-radius:6px;
+  padding:3px 9px;
+  font-size:12.5px;
+  font-weight:700;
+}
+
+.listing p {font-size:14.5px}
+
+.listing-foot {
+  margin-top:auto;
+  padding-top:14px;
+  border-top:1px solid var(--border);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  font-size:13px;
+}
+
+.listing-foot a {
+  font-weight:800;
+  color:var(--green);
+}
+
+.listing-foot a:hover {text-decoration:underline}
+
+.source {color:var(--muted)}
+
+.hidden {display:none!important}
+
+.note {
+  margin-top:34px;
+  font-size:13px;
+  background:white;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:18px 22px;
+}
+
+/* OPERATOR CHECKLIST */
+.check {
+  padding:11px 0;
+  border-bottom:1px solid var(--border);
+}
+
+.check:before {
+  content:"✓";
+  font-weight:900;
+  color:var(--green);
+  margin-right:12px;
+}
+
+.card {
+  height:100%;
+  background:white;
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:30px;
+}
+
+/* OWNER CTA */
+.owner {
+  background:var(--lime);
+  border-radius:18px;
+  padding:44px;
+  display:flex;
+  gap:38px;
+  align-items:center;
+}
+
+.owner-photo {
+  width:190px;
+  height:190px;
+  flex-shrink:0;
+  border-radius:50%;
+  object-fit:cover;
+  border:6px solid white;
+  background:var(--soft);
+}
+
+.owner p {color:var(--green)}
+
+/* FOOTER */
+footer {
+  background:#10231b;
+  padding:45px 0 25px;
+  color:white;
+}
+
+footer p,
+footer a:not(.navbar-brand) {color:#bdcbbd}
+
+.footer-inner {
+  display:flex;
+  justify-content:space-between;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.footer-links {
+  display:flex;
+  gap:18px;
+  flex-wrap:wrap;
+}
+
+footer hr {
+  border:0;
+  border-top:1px solid #48604f;
+  margin:30px 0 15px;
+}
+
+.small {font-size:13px}
+.mb-0 {margin-bottom:0}
+
+
+/* VENDOR DIRECTORY */
+.jump {
+  position:sticky;
+  top:77px;
+  z-index:50;
+  background:white;
+  border-bottom:1px solid var(--border);
+  padding:12px 0;
+  overflow-x:auto;
+  white-space:nowrap;
+}
+
+.jump a {
+  display:inline-block;
+  font-size:13px;
+  font-weight:700;
+  padding:6px 14px;
+  margin-right:6px;
+  border:1px solid var(--border);
+  border-radius:30px;
+}
+
+.jump a:hover {border-color:var(--green);color:var(--green)}
+
+.directory {
+  display:flex;
+  gap:48px;
+  align-items:flex-start;
+}
+
+.directory-main {flex:1;min-width:0}
+
+.vendor-section {
+  padding:0 0 46px;
+  margin-bottom:46px;
+  border-bottom:1px solid var(--border);
+}
+
+.vendor-section:last-child {border-bottom:0;margin-bottom:0}
+
+.vendor-section h2 {font-size:clamp(1.6rem,2.4vw,2.2rem)}
+
+.vendor-section p {font-size:16.5px}
+
+.aside {
+  width:320px;
+  flex-shrink:0;
+  position:sticky;
+  top:150px;
+}
+
+.aside .card {padding:26px}
+.aside .card + .card {margin-top:18px}
+.aside .check {font-size:14px}
+
+@media(max-width:991px) {
+  .directory {flex-direction:column}
+  .aside {width:100%;position:static}
+}
+
+/* MOBILE */
+@media(max-width:767px) {
+  section {padding:60px 0}
+  .hero {padding:70px 0 60px}
+  .nav-inner {flex-wrap:wrap}
+
+  .logo-img {
+    height:40px;
+    max-width:170px;
+  }
+
+  .footer-logo {height:45px}
+  .nav-toggle {display:block}
+
+  .nav-links {
+    display:none;
+    flex-direction:column;
+    align-items:stretch;
+    width:100%;
+    gap:0;
+    padding-bottom:15px;
+  }
+
+  .nav-links.open {display:flex}
+  .nav-links a {padding:10px 0}
+  .nav-links .btn {margin-top:8px}
+
+  .hero-actions {flex-direction:column}
+  .hero-actions .btn {width:100%}
+
+  .stats {gap:22px}
+
+  .owner {
+    flex-direction:column;
+    text-align:center;
+    padding:32px 22px;
+  }
+
+  .owner-photo {width:150px;height:150px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="navbar">
+  <div class="container nav-inner">
+
+    <a class="navbar-brand" href="/index.html">
+      <img src="/img/logo.png"
+           alt="Resto Roth Restaurant Consulting"
+           class="logo-img">
+    </a>
+
+    <button class="nav-toggle"
+            aria-label="Toggle navigation"
+            aria-controls="nav"
+            aria-expanded="false">☰</button>
+
+    <nav class="nav-links" id="nav">
+      <a href="/index.html">Home</a>
+      <a href="/index.html#services">Services</a>
+      <a href="/resturant-listings/locations/charleston.html">Listings</a>
+      <a href="/vendor-listings/charleston.html" class="active">Vendors</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+      <a class="btn btn-proof" href="/contact.html#booking">
+        Book a Consultation
+      </a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+
+    <div class="kicker">Vendor Listings | Charleston, SC</div>
+
+    <h1>
+      Restaurant Vendors & Suppliers in
+      <span>Charleston, SC.</span>
+    </h1>
+
+    <p class="lead">
+      The distributors, farmers, fishermen, roasters and service companies Charleston
+      kitchens actually rely on — organized by what you need to open the doors and keep them open.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#directory" class="btn btn-proof">Browse Vendors</a>
+      <a href="/contact.html#booking" class="btn btn-outline">Get Vendor Recommendations</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><strong>8</strong><span>Vendor categories</span></div>
+      <div class="stat"><strong>25+</strong><span>Suppliers & service companies</span></div>
+      <div class="stat"><strong>Dec 2026</strong><span>Last checked</span></div>
+    </div>
+
+  </div>
+</section>
+
+<div class="crumbs">
+  <div class="container">
+    <a href="/index.html">Home</a> &nbsp;/&nbsp; Vendor Listings &nbsp;/&nbsp; Charleston, SC
+  </div>
+</div>
+
+<nav class="jump" aria-label="Vendor categories">
+  <div class="container">
+    <a href="#distributors">Distributors</a>
+    <a href="#produce">Local Produce</a>
+    <a href="#seafood">Seafood</a>
+    <a href="#coffee">Coffee</a>
+    <a href="#beverage">Beer, Wine & Spirits</a>
+    <a href="#equipment">Equipment</a>
+    <a href="#hood">Hood Cleaning</a>
+    <a href="#cleaning">Cleaning</a>
+  </div>
+</nav>
+
+<section id="directory">
+  <div class="container">
+    <div class="directory">
+
+      <div class="directory-main">
+
+        <!-- DISTRIBUTORS -->
+        <div class="vendor-section" id="distributors">
+          <div class="kicker">Broadline Distribution & Cash-and-Carry</div>
+          <h2>Broadline distributors handle the bulk of a Charleston kitchen's orders.</h2>
+          <p>
+            Most independent restaurants run a primary truck from a national broadliner like
+            <a href="https://www.sysco.com/" target="_blank" rel="noopener">Sysco</a>,
+            <a href="https://www.usfoods.com/" target="_blank" rel="noopener">US Foods</a> or
+            <a href="https://www.pfgc.com/" target="_blank" rel="noopener">Performance Foodservice</a>
+            for dry goods, proteins, dairy, paper and chemicals, then layer local specialists on top.
+            Get two quotes on your top 30 items before you sign anything. Delivery minimums and
+            fuel surcharges matter as much as case prices.
+          </p>
+          <p>
+            For fill-in orders and anything you forgot, two cash-and-carry warehouses sit on Meeting
+            Street Road in North Charleston.
+            <a href="https://www.restaurantdepot.com/" target="_blank" rel="noopener">Restaurant Depot</a>
+            at 3600 Meeting Street Rd (843-529-0699) is members-only and requires a business license.
+            The <a href="https://chefstore.com/content/setStore/8104" target="_blank" rel="noopener">US Foods CHEF'STORE</a>
+            at 1510 Meeting Street is open to anyone and runs seven days a week, so it's the one your
+            kitchen manager will use on a Sunday.
+          </p>
+        </div>
+
+        <!-- PRODUCE -->
+        <div class="vendor-section" id="produce">
+          <div class="kicker">Local Produce & Farm Sourcing</div>
+          <h2>Two Charleston produce houses supply most of the city's farm-to-table menus.</h2>
+          <p>
+            <a href="https://limehouseproduce.com/" target="_blank" rel="noopener">Limehouse Produce</a>
+            has supplied Charleston restaurants since the 1940s from its campus at 2660 Carner Ave in
+            North Charleston (843-556-3400). It's a family-owned wholesaler that carries conventional
+            produce alongside South Carolina farm specialties, herbs and dairy, and delivers to
+            foodservice accounts that meet its minimums. Smaller operators can arrange pickup.
+          </p>
+          <p>
+            <a href="https://coastalconservationleague.org/projects/growfood/" target="_blank" rel="noopener">GrowFood Carolina</a>,
+            the nonprofit food hub at 990 Morrison Drive (843-727-0091), buys from small farms across
+            the region and sells to restaurants wholesale. Restaurants are its biggest buyers, and
+            menus that list GrowFood farms carry real credibility with Charleston diners. Limehouse is
+            also a member of <a href="https://certifiedsc.com/" target="_blank" rel="noopener">Certified SC Grown</a>,
+            whose directory is worth browsing for meat, dairy and specialty producers who sell direct.
+          </p>
+        </div>
+
+        <!-- SEAFOOD -->
+        <div class="vendor-section" id="seafood">
+          <div class="kicker">Seafood Purveyors</div>
+          <h2>Local seafood suppliers put Lowcountry fish and shrimp on Charleston menus.</h2>
+          <p>
+            <a href="http://www.crosbysseafood.com/" target="_blank" rel="noopener">Crosby's Seafood</a>
+            runs its wholesale operation from 2019 Cherry Hill Lane in North Charleston (843-577-3531)
+            and delivers local and domestic seafood — fresh, frozen and smoked — to restaurants across
+            the area. Its sister market,
+            <a href="https://www.lowcountrylocalfirst.org/member-directory/crosby's-fish-and-shrimp-co-" target="_blank" rel="noopener">Crosby's Fish & Shrimp</a>
+            on Folly Road, is handy for last-minute shrimp and oysters.
+          </p>
+          <p>
+            For day-boat fish, most of the city's top kitchens buy from
+            <a href="https://www.instagram.com/abundantseafood/" target="_blank" rel="noopener">Abundant Seafood</a>,
+            the Shem Creek operation run by Mark and Kerry Marhefka at 102 Haddrell Street in Mount
+            Pleasant. They won a James Beard Leadership Award for sustainable fishing and are known
+            for bringing underused local species to chefs. Their neighbor Tarvin Seafood sells local
+            shrimp to restaurants from the same dock. Expect the catch to set the menu, not the
+            other way around.
+          </p>
+        </div>
+
+        <!-- COFFEE -->
+        <div class="vendor-section" id="coffee">
+          <div class="kicker">Coffee Roasters</div>
+          <h2>Charleston roasters build wholesale coffee programs for restaurants.</h2>
+          <p>
+            A local roaster usually brings equipment and training along with the beans.
+            <a href="https://charlestoncitypaper.com/2020/08/05/springbok-coffee-gives-local-establishments-the-tools-to-run-an-efficient-coffee-program" target="_blank" rel="noopener">Springbok Coffee Roasters</a>
+            is built around wholesale. It offers discounted espresso machines through partners like
+            La Marzocco, does installs and trains staff at its downtown roastery.
+          </p>
+          <p>
+            <a href="https://www.faire.com/brand/b_f2oxfjgt4a" target="_blank" rel="noopener">Charleston Coffee Roasters</a>
+            focuses on organic blends sold wholesale.
+            <a href="https://certifiedsc.com/csc-member/cup-fine-coffee-roasters" target="_blank" rel="noopener">Cup Fine Coffee & Roasters</a>
+            on Fleming Road in West Ashley supplies coffee and tea, and
+            <a href="https://charlestonlivingmag.com/coffee-talk" target="_blank" rel="noopener">Second State Coffee</a>
+            roasts specialty-grade beans in town and runs its own cafés. Ask each one what
+            they'll provide in grinders, brewers and barista training before you compare price per pound.
+          </p>
+        </div>
+
+        <!-- BEVERAGE -->
+        <div class="vendor-section" id="beverage">
+          <div class="kicker">Beer, Wine & Spirits</div>
+          <h2>A handful of distributors control most of Charleston's bar program options.</h2>
+          <p>
+            South Carolina uses a three-tier system, so your liquor license dictates who you can
+            buy from, and each brand is carried by a specific distributor.
+            <a href="https://www.southernglazers.com/" target="_blank" rel="noopener">Southern Glazer's Wine & Spirits</a>
+            has a North Charleston branch on Three Lakes Road (843-529-0432). Ben Arnold-Sunbelt
+            Beverage, the state's largest wine and spirits wholesaler, works from 921 Commerce Circle
+            in Hanahan (843-745-1990).
+          </p>
+          <p>
+            For a wine list that doesn't look like every other one on King Street, meet the smaller
+            importers. Grassroots Wine Wholesalers is on Spartan Boulevard in North Charleston
+            (843-552-6450), and Advintage imports fine wine and craft beer out of Charleston. Reps
+            from these houses will often help build your opening list at no charge.
+          </p>
+        </div>
+
+        <!-- EQUIPMENT -->
+        <div class="vendor-section" id="equipment">
+          <div class="kicker">Kitchen Equipment & Smallwares</div>
+          <h2>Equipment buying splits between local dealers and online warehouses.</h2>
+          <p>
+            For a full buildout, a local dealer who designs, installs and services the line is worth
+            the premium. <a href="https://superpages.com/north-charleston-sc/bpp/berlins-restaurant-supply-10140623" target="_blank" rel="noopener">Berlin's Restaurant Supply</a>
+            at 5051 Rivers Ave in North Charleston is a long-running local option for equipment and kitchen design.
+          </p>
+          <p>
+            For smallwares, refrigeration and replacement pieces, online warehouses like
+            <a href="https://www.webstaurantstore.com/locations/south-carolina/charleston-restaurant-supply" target="_blank" rel="noopener">WebstaurantStore</a>
+            and <a href="https://www.katom.com/location/sc/charleston" target="_blank" rel="noopener">KaTom</a>
+            ship to Charleston in a few days, usually below local shelf prices. Check how warranty
+            service works before you buy a reach-in or ice machine online, because someone local
+            still has to fix it.
+          </p>
+        </div>
+
+        <!-- HOOD -->
+        <div class="vendor-section" id="hood">
+          <div class="kicker">Hood Cleaning & Fire Safety</div>
+          <h2>Hood cleaners must be on the City of Charleston's qualified list.</h2>
+          <p>
+            Inside city limits, the Charleston Fire Marshal only accepts kitchen exhaust cleaning from
+            contractors who have passed its qualification process and file reports through the city's
+            compliance system. Start with the
+            <a href="https://charleston-sc.gov/1459/Qualified-Vendors" target="_blank" rel="noopener">city's qualified vendor list</a>.
+            Approved companies include Certified Hood and Fire Specialists (843-693-7194) and East
+            Coast Cleaning SC (843-312-2730), and franchise operators like
+            <a href="https://www.homeadvisor.com/rated.HoodzofCharleston.28539274.html" target="_blank" rel="noopener">Hoodz of Charleston</a>
+            serve the wider area.
+          </p>
+          <p>
+            Fire suppression systems also need service every six months. The
+            <a href="https://charleston-sc.gov/1442/Commercial-Kitchen-Exhaust" target="_blank" rel="noopener">city's kitchen exhaust page</a>
+            explains cleaning frequency and recordkeeping. Keep the punched service sticker on every
+            hood and the report on file — inspectors ask for both.
+          </p>
+        </div>
+
+        <!-- CLEANING -->
+        <div class="vendor-section" id="cleaning">
+          <div class="kicker">Restaurant Cleaning Services</div>
+          <h2>Overnight cleaning crews keep dining rooms and restrooms inspection-ready.</h2>
+          <p>
+            A deep clean after close lets your staff focus on service.
+            <a href="https://anagocleaning.com/charleston/janitorial-services/restaurant-cleaning/" target="_blank" rel="noopener">Anago Cleaning Systems of Charleston</a>
+            (843-874-8997) runs restaurant cleaning plans across Charleston, Mount Pleasant,
+            Summerville and Goose Creek.
+            <a href="https://enviro-master.com/commercial-cleaning-locations/charleston-south-carolina/restaurant-cleaning-supplies" target="_blank" rel="noopener">Enviro-Master</a>
+            focuses on restroom sanitation and cleaning supplies for Charleston restaurants. Ask any
+            crew for proof of insurance and a written checklist before handing over a key.
+          </p>
+          <p>
+            For more locally owned suppliers in every category, search the
+            <a href="https://www.lowcountrylocalfirst.org/" target="_blank" rel="noopener">Lowcountry Local First</a>
+            member directory. When you're ready to look at space, see our
+            <a href="/resturant-listings/locations/charleston.html">Charleston restaurant listings</a>.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="aside">
+
+        <div class="card">
+          <h3>How We Vet a New Vendor</h3>
+          <div class="check">Quote on your top 30 items, not one</div>
+          <div class="check">Delivery days, cutoffs and minimums</div>
+          <div class="check">Fuel surcharges and fees in writing</div>
+          <div class="check">Credit and return policy for bad product</div>
+          <div class="check">A rep who answers on a Saturday</div>
+          <div class="check">References from two current kitchens</div>
+        </div>
+
+        <div class="card" style="background:var(--lime);border-color:var(--lime)">
+          <div class="kicker">Restaurant Owner to Restaurant Owner</div>
+          <h3>Not sure which vendors fit your concept?</h3>
+          <p class="small">
+            We'll review your current invoices and tell you where you're overpaying and who to call instead.
+          </p>
+          <a href="/contact.html#booking" class="btn btn-proof" style="width:100%">Book a Consultation</a>
+        </div>
+
+      </aside>
+
+    </div>
+
+    <p class="note">
+      Vendor details come from public business listings and were last checked in December 2026.
+      Phone numbers, addresses and service areas change — confirm directly with each vendor.
+      Resto Roth is not paid by any vendor listed here.
+    </p>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+
+    <div class="footer-inner">
+
+      <div>
+        <a href="/index.html" class="navbar-brand">
+          <img src="/img/logo.png"
+               alt="Resto Roth Restaurant Consulting"
+               class="logo-img footer-logo">
+        </a>
+        <p>
+          Resto Roth — Restaurant consulting from
+          real owners and operators.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="/index.html">Home</a>
+        <a href="/resturant-listings/locations/charleston.html">Charleston Listings</a>
+        <a href="/vendor-listings/charleston.html">Charleston Vendors</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <p class="small mb-0">
+      &copy; <span class="year"></span>
+      Resto Roth. All rights reserved.
+    </p>
+
+  </div>
+</footer>
+
+<script>
+document.querySelector(".nav-toggle").addEventListener("click", function() {
+  const nav = document.getElementById("nav");
+  const open = nav.classList.toggle("open");
+  this.setAttribute("aria-expanded", String(open));
+});
+
+document.querySelectorAll(".year").forEach(function(element) {
+  element.textContent = new Date().getFullYear();
+});
+
+/* Listing filters */
+document.querySelectorAll(".filter").forEach(function(button) {
+  button.addEventListener("click", function() {
+    const f = this.dataset.filter;
+
+    document.querySelectorAll(".filter").forEach(function(b) {
+      b.classList.toggle("active", b === button);
+    });
+
+    document.querySelectorAll("#listing-grid .item").forEach(function(item) {
+      const show =
+        f === "all" ||
+        item.dataset.type === f ||
+        item.dataset.area === f;
+      item.classList.toggle("hidden", !show);
+    });
+  });
+});
+</script>
+
+</body>
+</html>
