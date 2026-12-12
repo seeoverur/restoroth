@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -374,6 +373,43 @@ footer hr {
 .mb-0 {margin-bottom:0}
 .small {font-size:13px}
 
+/* RESOURCES */
+.resource {
+  display:flex;
+  flex-direction:column;
+  height:100%;
+  background:white;
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:30px;
+  transition:.2s;
+}
+
+.resource:hover {
+  transform:translateY(-3px);
+  border-color:var(--green);
+  box-shadow:0 14px 30px rgba(21,43,36,.09);
+}
+
+.resource .tag-label {
+  align-self:flex-start;
+  background:var(--lime);
+  color:var(--dark);
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  border-radius:30px;
+  padding:4px 11px;
+  margin-bottom:18px;
+}
+
+.resource .go {
+  margin-top:auto;
+  font-weight:800;
+  color:var(--green);
+}
+
 /* MOBILE */
 @media(max-width:767px) {
   section {padding:60px 0}
@@ -439,6 +475,8 @@ footer hr {
     <nav class="nav-links" id="nav">
       <a href="index.html">Home</a>
       <a href="#services">Services</a>
+      <a href="#resources">Listings</a>
+      <a href="/vendor-listings/charleston.html">Vendors</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
       <a class="btn btn-proof" href="contact.html#booking">
@@ -744,6 +782,53 @@ footer hr {
   </div>
 </section>
 
+<!-- LISTINGS & VENDORS -->
+<section id="resources">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="kicker">Restaurant Listings & Vendor Directory</div>
+      <h2>Find a space and the suppliers to run it.</h2>
+      <p>
+        Current restaurant spaces for lease and businesses for sale across the
+        Charleston area, plus the distributors, purveyors and service companies
+        local kitchens rely on — picked out and annotated by working operators.
+      </p>
+    </div>
+
+    <div class="row">
+
+      <div class="col-md-6">
+        <a class="resource" href="/resturant-listings/locations/charleston.html">
+          <span class="tag-label">Restaurant Listings</span>
+          <h3>Charleston Restaurant Spaces</h3>
+          <p>
+            Second-generation kitchens, lease assignments and turnkey restaurants
+            on King Street, East Bay, WestEdge, James Island, West Ashley and
+            North Charleston.
+          </p>
+          <span class="go">View Charleston listings →</span>
+        </a>
+      </div>
+
+      <div class="col-md-6">
+        <a class="resource" href="/vendor-listings/charleston.html">
+          <span class="tag-label">Vendor Directory</span>
+          <h3>Charleston Restaurant Vendors</h3>
+          <p>
+            Food distributors, local produce and seafood, coffee roasters,
+            beverage distributors, kitchen equipment, hood cleaning and
+            commercial cleaning companies.
+          </p>
+          <span class="go">Browse Charleston vendors →</span>
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
 <!-- WHY RESTO ROTH -->
 <section class="bg-soft">
   <div class="container">
@@ -1038,7 +1123,7 @@ footer hr {
       <div>
 
         <a href="index.html" class="navbar-brand">
-          <img src="img/logo.png"
+          <img src="/img/logo.png"
                alt="Resto Roth Restaurant Consulting"
                class="logo-img footer-logo">
         </a>
@@ -1052,6 +1137,8 @@ footer hr {
 
       <div class="footer-links">
         <a href="index.html">Home</a>
+        <a href="/resturant-listings/locations/charleston.html">Charleston Listings</a>
+        <a href="/vendor-listings/charleston.html">Charleston Vendors</a>
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
         <a href="privacy.html">Privacy</a>
